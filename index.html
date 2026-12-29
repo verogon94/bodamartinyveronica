@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=0.7">
+  <title>MARTÍN & VERÓNICA</title>
+  
+  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">MARTÍN <span class="ampersand-hero">&</span> VERÓNICA</h1>
+      <br><br>
+      <h2 class="nos-casamos">¡NOS CASAMOS!</h2>
+    </div>
+    <a href="#la-fecha" class="scroll-down" aria-label="Ir a la siguiente sección">↓</a>
+  </section>
+
+  <!-- FECHA -->
+  <section id="la-fecha" class="date-section">
+    <div class="container">
+      <p class="descripcion">
+        <br>
+      Después de muchas aventuras compartidas, hemos decidido emprender la más hermosa de cuantas nos ha dado la vida: 
+      darnos el tan esperado «sí, quiero».
+Y tenemos por gran privilegio que nos acompañéis a celebrar esta gran fiesta de nuestra boda, 
+y por dicha singular poder fabricar entre todos recuerdos que el tiempo no habrá de borrar jamás.
+      </p>
+      <br>
+      <p class="descripcion">Y pues bien sabéis que nunca fuimos de conformarnos con una sola aventura,
+         ni de tomar por terminado un viaje cuando aún quedan mares por surcar, ponemos rumbo a</p>
+    </div>
+  </section>
+
+  <!-- SEPARADOR CON IMAGEN -->
+  <div class="container">
+    <div class="separador-imagen-container">
+      <img src="img/separador-ok.png" alt="Separador decorativo" class="separador-img">
+    </div>
+  </div>
+
+  <!-- UBICACIONES CON EFECTO REVELAR -->
+  <section id="ubicaciones">
+    <br>
+    <div class="container">
+      <div class="locations-grid">
+        
+        <!-- TARJETA 1 -->
+        <div class="location-card">
+          <div class="card-title-overlapped">
+            <span class="card-prefix">La</span>
+            <h2 class="card-main-title">CEREMONIA</h2>
+          </div>
+
+          <div class="reveal-area" onclick="toggleReveal(this)">
+            <div class="reveal-cover">
+              <p class="location-description">
+                En el corazón de la capital del reino
+              </p>
+              <br>
+              <div class="click-hint"><span>Haz clic para descubrir</span></div>
+              <br>
+            </div>
+
+            <div class="card-hidden-content">
+              <img src="img/plaza_mayor.png" alt="Ilustración Plaza Mayor Madrid" class="location-illustration">
+              <p class="location-description">
+                <i>Donde el amor se hizo verso </i>comenzará nuestra aventura.
+                <br>
+                <small><small>Lope de Vega. Justas Poéticas. 1620.</small></small>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TARJETA 2 -->
+        <div class="location-card">
+          <div class="card-title-overlapped">
+            <span class="card-prefix">La</span>
+            <h2 class="card-main-title">CELEBRACIÓN</h2>
+          </div>
+
+          <div class="reveal-area" onclick="toggleReveal(this)">
+            <div class="reveal-cover">
+              <p class="location-description">
+                En un lugar <i>secreto</i> del nuevo mundo
+              </p>
+              <br>
+              <div class="click-hint"><span>Haz clic para descubrir</span></div>
+              <br>
+            </div>
+
+            <div class="card-hidden-content">
+              <img src="img/Imagen_vector_PuntaCana.svg" alt="Ilustración playa" class="location-illustration">
+              <p class="location-description">
+                Allende el mar nos aguarda <i>la más hermosa cosa del mundo.</i>
+                <br>
+                <small><small>Cristóbal Colón. Diario de a bordo del primer viaje. 11 de diciembre de 1492.</small></small>
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CUENTA ATRÁS -->
+  <section class="countdown-section">
+    
+    <div class="container">
+      <h2 class="section-title">FALTAN:</h2>
+      <div class="countdown-container">
+        <div class="time-box"><span class="time-value" id="days">00</span><span class="time-label">Días</span></div>
+        <div class="time-box"><span class="time-value" id="hours">00</span><span class="time-label">Hrs</span></div>
+        <div class="time-box"><span class="time-value" id="minutes">00</span><span class="time-label">Min</span></div>
+        <div class="time-box"><span class="time-value" id="seconds">00</span><span class="time-label">Seg</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEPARADOR CON IMAGEN -->
+  <div class="container">
+    <div class="separador-imagen-container">
+      <img src="img/separador-ok.png" alt="Separador decorativo" class="separador-img">
+    </div>
+  </div>
+
+  <!-- SECCIÓN ¿Y DÓNDE OS LLEVAMOS? -->
+  <section class="donde-os-llevamos-section">
+    <div class="container">
+      <h2 class="section-title">¿Y DÓNDE OS LLEVAMOS?</h2>
+      <div class="donde-link-wrapper">
+        <!-- Botón que cambiará automáticamente -->
+        <a id="btn-revelar" 
+           href="javascript:void(0)" 
+           class="aventuras-btn disabled" 
+           style="pointer-events: none; opacity: 0.6;" 
+           title="El enlace se activará próximamente">
+          Descubrir dónde os llevamos.
+        </a>
+      </div>
+    </div>
+  </section>
+  <hr class="divider">
+
+  <!-- GALERÍA CARRUSEL PANORÁMICO MANUAL -->
+  <section class="gallery-section-full">
+    <div class="container">
+      <h2 class="section-title">ALGUNOS RECUERDOS</h2>
+    </div>
+    <br>
+    
+    <div class="carousel-full-wrapper" id="carouselWrapper">
+      <div class="carousel-full-track" id="carouselTrack">
+        <div class="carousel-full-slide"><img src="img/foto1.jpg" alt="Momento 1" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto3.jpg" alt="Momento 2" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto4.JPG" alt="Momento 3" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto2.jpg" alt="Momento 4" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto5.png" alt="Momento 5" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto6.png" alt="Momento 6" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto7.png" alt="Momento 7" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto8.png" alt="Momento 8" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto9.png" alt="Momento 9" class="zoomable-img"></div>
+        <div class="carousel-full-slide"><img src="img/foto10.png" alt="Momento 10" class="zoomable-img"></div>
+      </div>
+
+      <!-- BOTONES DE FLECHAS MINIMALISTAS -->
+      <button class="carousel-full-btn prev" id="prevBtn" aria-label="Anterior">&#10094;</button>
+      <button class="carousel-full-btn next" id="nextBtn" aria-label="Siguiente">&#10095;</button>
+    </div>
+    <br>
+  </section>
+
+  <!-- SECCIÓN IMAGEN BANNER FINAL -->
+  <section class="banner-imagen">
+    <div class="banner-overlay"></div>
+    <div class="banner-content">
+      <p class="descripcion-banner">...sigamos sumando momentos...</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>2026 © Creado por Verónica y Martín con mucho <span class="fa fa-heart pulse2"></span> para vosotros</p>
+  </footer>
+
+  <!-- MODAL / LIGHTBOX -->
+  <div id="image-modal" class="modal-overlay">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modal-img" alt="Vista ampliada">
+  </div>
+
+
+  <!-- BOTÓN FLOTANTE DE CONTROL DE MÚSICA -->
+<button id="btn-musica" class="musica-float-btn" onclick="toggleMusica()" aria-label="Reproducir o pausar música">
+  <i id="icono-musica" class="fa fa-play"></i>
+</button>
+
+  <!-- AUDIO -->
+  <audio id="musica-final" preload="auto" loop>
+    <source src="audio/Boccherini.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+  </audio>
+
+  <script>
+    function toggleReveal(element) {
+      element.classList.toggle('revealed');
+    }
+
+    /* CUENTA ATRÁS */
+    const targetDate = new Date(2026, 10, 28, 17, 0, 0).getTime();
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const difference = targetDate - now;
+
+      if (difference > 0) {
+        const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+        document.getElementById('days').innerText = days < 10 ? '0' + days : days;
+        document.getElementById('hours').innerText = hours < 10 ? '0' + hours : hours;
+        document.getElementById('minutes').innerText = minutes < 10 ? '0' + minutes : minutes;
+        document.getElementById('seconds').innerText = seconds < 10 ? '0' + seconds : seconds;
+      }
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    /* MODAL AMPLIFICADOR DE IMAGEN */
+    const modal = document.getElementById('image-modal');
+    const modalImg = document.getElementById('modal-img');
+    const closeBtn = document.getElementsByClassName('modal-close')[0];
+
+    document.querySelectorAll('.zoomable-img').forEach(img => {
+      img.addEventListener('click', function() {
+        modal.style.display = 'flex';
+        modalImg.src = this.src;
+      });
+    });
+
+    closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.style.display = 'none';
+    });
+
+
+/* CONTROL MANUAL DE MÚSICA CON BOTÓN FLOTANTE */
+function toggleMusica() {
+  const audio = document.getElementById('musica-final');
+  const icono = document.getElementById('icono-musica');
+  const btn = document.getElementById('btn-musica');
+
+  if (audio.paused) {
+    audio.play().then(() => {
+      icono.className = 'fa fa-pause';
+      btn.classList.add('reproduciendo');
+    }).catch(error => {
+      console.log("Error al reproducir el audio:", error);
+    });
+  } else {
+    audio.pause();
+    icono.className = 'fa fa-play';
+    btn.classList.remove('reproduciendo');
+  }
+}
+
+    /* LÓGICA DEL CARRUSEL EXCLUSIVAMENTE MANUAL */
+    const track = document.getElementById('carouselTrack');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    let currentOffset = 0;
+
+    function getSlideWidth() {
+      const slide = track.querySelector('.carousel-full-slide');
+      return slide ? slide.offsetWidth : 300;
+    }
+
+    function moveNext() {
+      const slideWidth = getSlideWidth();
+      currentOffset += slideWidth;
+      
+      track.style.transition = 'transform 0.5s ease-in-out';
+      track.style.transform = `translateX(-${currentOffset}px)`;
+
+      setTimeout(() => {
+        if (currentOffset >= slideWidth) {
+          track.style.transition = 'none';
+          track.appendChild(track.firstElementChild);
+          currentOffset -= slideWidth;
+          track.style.transform = `translateX(-${currentOffset}px)`;
+        }
+      }, 500);
+    }
+
+    function movePrev() {
+      const slideWidth = getSlideWidth();
+      
+      track.style.transition = 'none';
+      track.insertBefore(track.lastElementChild, track.firstElementChild);
+      currentOffset += slideWidth;
+      track.style.transform = `translateX(-${currentOffset}px)`;
+
+      setTimeout(() => {
+        track.style.transition = 'transform 0.5s ease-in-out';
+        currentOffset -= slideWidth;
+        track.style.transform = `translateX(-${currentOffset}px)`;
+      }, 20);
+    }
+
+    // Activa el clic para agrandar/achicar la imagen de lista de aparejos
+const aparejosImg = document.querySelector('.aparejos-img');
+if (aparejosImg) {
+  aparejosImg.addEventListener('click', () => {
+    aparejosImg.classList.toggle('ampliada');
+  });
+}
+
+    // Pasa fotos únicamente al hacer clic en las flechas
+    nextBtn.addEventListener('click', moveNext);
+    prevBtn.addEventListener('click', movePrev);
+
+    /* ACTIVACIÓN AUTOMÁTICA DEL BOTÓN A UNA FECHA Y HORA CONCRETA */
+    // Configura aquí la fecha y hora exactas de activación (Año, Mes [0-11], Día, Hora, Minutos, Segundos)
+    // Nota: El mes en JavaScript empieza en 0 (0 = Enero, 8 = Septiembre, 9 = Octubre, etc.)
+    const fechaActivacion = new Date(2026, 8, 26, 15, 30, 0).getTime(); // 26 de Septiembre de 2026 a las 15:30 PM
+
+    function comprobarActivacionBoton() {
+      const ahora = new Date().getTime();
+      const boton = document.getElementById('btn-revelar');
+
+      if (boton && ahora >= fechaActivacion) {
+        // Habilitar enlace y cambiar estilos
+        boton.href = "https://www.bodamartinyveronica.com/donde-os-llevamos.html";
+        boton.classList.remove('disabled');
+        boton.style.pointerEvents = "auto";
+        boton.style.opacity = "1";
+        boton.title = "Haz clic para descubrir la travesía";
+        boton.innerText = "Descubrir dónde os llevamos";
+      }
+    }
+
+    // Comprobar al cargar la página y revisar cada segundo
+    document.addEventListener('DOMContentLoaded', comprobarActivacionBoton);
+    setInterval(comprobarActivacionBoton, 1000);
+  
+  </script>
+</body>
+</html>
